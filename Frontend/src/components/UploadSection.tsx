@@ -21,14 +21,14 @@ function UploadSection() {
   }
 
   return (
-    <section className="rounded-2xl border border-dm-primary-container bg-gradient-to-b from-dm-primary-container/60 to-white px-6 py-9 text-center shadow-sm ring-1 ring-dm-primary-container/60 sm:px-10 sm:py-10">
-      <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-dm-primary text-dm-on-primary shadow-md shadow-dm-primary/20">
+    <section className="rounded-2xl border border-dm-primary-container bg-[radial-gradient(ellipse_at_top,rgba(27,58,89,0.05),transparent_65%),linear-gradient(to_bottom,rgba(237,243,249,0.6),#ffffff)] px-6 py-9 text-center shadow-sm ring-1 ring-inset ring-white/70 sm:px-10 sm:py-10">
+      <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-dm-primary text-dm-on-primary shadow-md shadow-dm-primary/15 ring-1 ring-white/15">
         <span className="material-symbols-outlined text-[22px]">
           cloud_upload
         </span>
       </div>
 
-      <h2 className="text-base font-semibold tracking-tight text-slate-900">
+      <h2 className="text-[16px] font-semibold tracking-tight text-slate-900">
         Upload your documents
       </h2>
 
