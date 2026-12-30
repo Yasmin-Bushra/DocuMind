@@ -21,7 +21,7 @@ function Login() {
   const navigate = useNavigate();
   const location = useLocation();
   const state = (location.state ?? {}) as LocationState;
-  const { signIn } = useAuth();
+  const { signIn, sessionExpired } = useAuth();
 
   const [email, setEmail] = useState(state.email ?? '');
   const [password, setPassword] = useState('');
@@ -44,7 +44,7 @@ function Login() {
 
     setLoading(true);
     await wait();
-    const result = signIn(email, password);
+    const result = signIn(email, password, remember);
     setLoading(false);
 
     if (!result.ok) {
@@ -65,6 +65,12 @@ function Login() {
         {state.verified && (
           <Notice tone="success">
             Your email is verified. You can now sign in to your workspace.
+          </Notice>
+        )}
+
+        {sessionExpired && (
+          <Notice tone="info">
+            Your session has expired. Please sign in again.
           </Notice>
         )}
 

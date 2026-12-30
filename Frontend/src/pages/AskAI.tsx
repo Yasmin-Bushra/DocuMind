@@ -57,22 +57,12 @@ function AskAI() {
           <h1 className="text-[19px] font-semibold tracking-tight text-slate-900 sm:text-[22px]">
             Ask AI
           </h1>
-          <p className="mt-1 text-[13px] text-slate-500">
-            Get answers and insights from your documents.
-          </p>
+        
         </div>
 
         {/* Document selector */}
         <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <p className="text-[13px] font-semibold text-slate-800">
-              Your conversation
-            </p>
-            <p className="mt-1 text-[12px] text-slate-500">
-              Choose which documents AI should use.
-            </p>
-          </div>
-
+          
           <div className="flex items-center gap-2">
             <div className="relative flex-1 sm:flex-none">
               <select

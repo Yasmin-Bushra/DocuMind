@@ -90,9 +90,7 @@ function Documents() {
               My Documents
             </h1>
 
-            <p className="mt-1 text-[14px] text-slate-500">
-              Manage and organize all your documents in one place.
-            </p>
+          
           </div>
 
           <button

@@ -5,7 +5,7 @@ import { useAuth } from '../auth/useAuth';
 const navigationItems = [
   { label: 'Overview', icon: 'home', path: '/dashboard' },
   { label: 'My Documents', icon: 'folder_open', path: '/documents' },
-   { label: 'Ask AI', icon: 'auto_awesome', path: '/ask-ai' },
+   { label: 'Ask DocuMind', icon: 'auto_awesome', path: '/ask-ai' },
    { label: 'Settings', icon: 'settings', path: '/settings' },
 ];
 
